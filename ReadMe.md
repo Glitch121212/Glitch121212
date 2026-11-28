@@ -1,5 +1,17 @@
-# 💫 About Me:
-🚀 Introduction<br>I'm a passionate student interested in technology, programming, and engineering. I enjoy solving challenging problems, exploring new technologies, and turning ideas into practical projects. I'm always looking to improve my skills, learn new things, and collaborate with others.<br>👨‍💻 About Me<br>🔭 I'm currently working on improving my programming skills and building personal projects.<br><br>👯 I'm looking to collaborate on software development and embedded systems projects.<br><br>🤝 I'm looking for help with exploring advanced technologies and improving my technical skills.<br><br>🌱 I'm currently learning programming, embedded systems, and software development.<br><br>💬 Ask me about technology, mathematics, physics, and problem-solving.<br><br>⚡ Fun fact: I believe every challenging problem is an opportunity to learn something new.
+# 💫 About Me
+
+### 👋 Hi, I'm Mohamed Hany!
+
+🚀 An aspiring engineer and technology enthusiast passionate about programming, software development, and problem-solving.
+
+I enjoy exploring new technologies, building practical projects, and turning ideas into real-world solutions. I'm always eager to learn, challenge myself, and develop my technical skills.
+
+- 🔭 **Currently working on:** Personal projects and improving my programming skills.
+- 🌱 **Currently learning:** C, C++, Python, and Embedded Systems.
+- 👯 **Looking to collaborate on:** Software development and engineering projects.
+- 💬 **Ask me about:** Programming, technology, mathematics, and problem-solving.
+- 🎯 **My goal:** To become a skilled engineer and create technology that makes a difference.
+- ⚡ **Fun fact:** Every bug is just another opportunity to learn something new!
 
 
 ## 🌐 Socials:
