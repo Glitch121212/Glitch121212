@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284">
+<rect width="1200" height="284" rx="18" fill="#0d0208"/><g><rect x="24" y="24" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="58" cy="72" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.00s" repeatCount="indefinite"/></circle>
+<text x="82" y="70" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">C</text>
+<text x="82" y="98" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">Embedded</text></g><g><rect x="316" y="24" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="350" cy="72" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.18s" repeatCount="indefinite"/></circle>
+<text x="374" y="70" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">C++</text>
+<text x="374" y="98" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">Firmware</text></g><g><rect x="608" y="24" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="642" cy="72" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.36s" repeatCount="indefinite"/></circle>
+<text x="666" y="70" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">C#</text>
+<text x="666" y="98" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">Software</text></g><g><rect x="900" y="24" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="934" cy="72" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.54s" repeatCount="indefinite"/></circle>
+<text x="958" y="70" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">Python</text>
+<text x="958" y="98" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">Scripting</text></g><g><rect x="24" y="142" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="58" cy="190" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.72s" repeatCount="indefinite"/></circle>
+<text x="82" y="188" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">ESP32</text>
+<text x="82" y="216" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">IoT / Wi-Fi</text></g><g><rect x="316" y="142" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="350" cy="190" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.90s" repeatCount="indefinite"/></circle>
+<text x="374" y="188" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">AVR</text>
+<text x="374" y="216" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">Microcontrollers</text></g><g><rect x="608" y="142" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="642" cy="190" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="1.08s" repeatCount="indefinite"/></circle>
+<text x="666" y="188" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">KiCad</text>
+<text x="666" y="216" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">PCB Design</text></g><g><rect x="900" y="142" width="268" height="96" rx="12" fill="#18040d" stroke="#5c0f1c"/>
+<circle cx="934" cy="190" r="7" fill="#ff2a3c"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="1.26s" repeatCount="indefinite"/></circle>
+<text x="958" y="188" font-family="Consolas,Menlo,monospace" font-size="27" font-weight="bold" fill="#ffffff">Git</text>
+<text x="958" y="216" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ff8b98">Version Control</text></g></svg>

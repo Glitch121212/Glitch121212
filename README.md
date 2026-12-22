@@ -1,59 +1,57 @@
-# Mohamed Hany
+<div align="center">
 
-**Embedded Systems & Software Engineering Student — Egypt**
+<img src="assets/banner.svg" alt="Mohamed Hany — Embedded Systems and Software Engineering" width="100%"/>
 
-I build at the intersection of software and hardware: microcontroller firmware,
-electronic circuit design, and the software that connects them. My current focus
-is embedded C/C++, ESP32 and AVR platforms, and taking designs from schematic
-to a manufacturable PCB.
+</div>
+
+I build at the intersection of software and hardware: microcontroller
+firmware, electronic circuit design, and the software that connects them.
+My focus is embedded C/C++, ESP32 and AVR platforms, and taking designs
+from schematic to a manufacturable PCB.
+
+```text
+$ git log --oneline --graph
+* 2026-12  Rebuilt this profile around embedded systems
+* 2026     Senior-year software development student (2026/2027)
+* 2026     Preparing for the Egyptian engineering equivalence exam
+* ongoing  Embedded systems · computer graphics · capstone project
+* next     Publishing documented firmware and hardware projects
+```
 
 ## Focus Areas
 
-- **Embedded firmware** — Embedded C, C/C++, GPIO, I2C, RTC and sensor interfacing
-- **Microcontrollers** — ESP32 (ESP32-S2), AVR
-- **Electronics** — circuit design, power regulation, relay/MOSFET switching, PCB design in KiCad
-- **Software** — C#, Python, problem solving, hardware–software integration
+| Area | What I work on |
+| --- | --- |
+| **Embedded firmware** | Embedded C, C/C++, GPIO, I2C, RTC and sensor interfacing |
+| **Microcontrollers** | ESP32, AVR |
+| **Electronics** | Circuit design, power regulation, relay/MOSFET switching, PCB design in KiCad |
+| **Software** | C#, Python, problem solving, hardware–software integration |
 
 ## Tech Stack
 
-**Languages**
+<div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<img src="assets/stack.svg" alt="C, C++, C#, Python, ESP32, AVR, KiCad, Git" width="100%"/>
 
-**Embedded & Hardware**
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![AVR](https://img.shields.io/badge/AVR-0B3D5C?style=flat-square)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## What I Am Building
-
-I am currently building a public portfolio of embedded and software
-projects — microcontroller firmware, circuit and PCB design, and
-hardware-software integration. New repositories will be documented here
-as they are published.
+</div>
 
 ## Currently
 
 - Senior-year software development student (2026/2027), with coursework in
   embedded systems, computer graphics, and a capstone project.
 - Preparing for the Egyptian engineering equivalence exam (معادلة هندسة).
-- Interested in internships and student roles in embedded systems and software
-  development in Egypt.
+- Interested in internships and student roles in embedded systems and
+  software development in Egypt.
+- Building a public portfolio of documented firmware and hardware projects.
 
 ## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Glitch121212&show_icons=true&hide_border=true&theme=transparent)
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Glitch121212&show_icons=true&hide_border=true&bg_color=0d0208&title_color=ff2a3c&icon_color=ff2a3c&text_color=ffd7dc)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Glitch121212&layout=compact&hide_border=true&bg_color=0d0208&title_color=ff2a3c&text_color=ffd7dc)
+
+</div>
 
 ## Contact
 
