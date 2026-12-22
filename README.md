@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Mohamed Hany — Embedded Systems and Software Engineering" width="100%"/>
+<img src="assets/header-final.svg" alt="Mohamed Hany — Embedded Systems and Software Engineering" width="100%"/>
 
 <img src="assets/log.svg" alt="git log timeline" width="100%"/>
 
