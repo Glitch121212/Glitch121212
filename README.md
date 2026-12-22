@@ -36,18 +36,12 @@ to a manufacturable PCB.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## Featured Project
+## What I Am Building
 
-### ESP32 School Bell System
-
-An automatic school bell controller built around an ESP32-S2 and a DS3231
-real-time clock. The design includes a complete KiCad schematic and a
-115 × 90 mm two-layer PCB, 5 V / 3.3 V power regulation, MOSFET-driven relay
-output for the bell, a manual push-button override, and status LED indication.
-Firmware schedules ringing times over I2C with no external libraries.
-
-- **Status:** PCB design complete (ERC/DRC clean, Gerber files generated); fabrication and hardware testing are the next step.
-- **Stack:** ESP32-S2 · DS3231 RTC · KiCad · Embedded C/C++ · I2C
+I am currently building a public portfolio of embedded and software
+projects — microcontroller firmware, circuit and PCB design, and
+hardware-software integration. New repositories will be documented here
+as they are published.
 
 ## Currently
 
