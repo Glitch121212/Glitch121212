@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohamed Hany — Embedded Systems and Software Engineering" width="100%"/>
+<img src="assets/header.svg" alt="Mohamed Hany — Embedded Systems and Software Engineering" width="100%"/>
+
+<img src="assets/log.svg" alt="git log timeline" width="100%"/>
+
+<img src="assets/stack.svg" alt="C, C++, C#, Python, ESP32, AVR, KiCad, Git" width="100%"/>
 
 </div>
 
@@ -8,15 +12,6 @@ I build at the intersection of software and hardware: microcontroller
 firmware, electronic circuit design, and the software that connects them.
 My focus is embedded C/C++, ESP32 and AVR platforms, and taking designs
 from schematic to a manufacturable PCB.
-
-```text
-$ git log --oneline --graph
-* 2026-12  Rebuilt this profile around embedded systems
-* 2026     Senior-year software development student (2026/2027)
-* 2026     Preparing for the Egyptian engineering equivalence exam
-* ongoing  Embedded systems · computer graphics · capstone project
-* next     Publishing documented firmware and hardware projects
-```
 
 ## Focus Areas
 
@@ -26,14 +21,6 @@ $ git log --oneline --graph
 | **Microcontrollers** | ESP32, AVR |
 | **Electronics** | Circuit design, power regulation, relay/MOSFET switching, PCB design in KiCad |
 | **Software** | C#, Python, problem solving, hardware–software integration |
-
-## Tech Stack
-
-<div align="center">
-
-<img src="assets/stack.svg" alt="C, C++, C#, Python, ESP32, AVR, KiCad, Git" width="100%"/>
-
-</div>
 
 ## Currently
 
@@ -48,8 +35,10 @@ $ git log --oneline --graph
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Glitch121212&show_icons=true&hide_border=true&bg_color=0d0208&title_color=ff2a3c&icon_color=ff2a3c&text_color=ffd7dc)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Glitch121212&layout=compact&hide_border=true&bg_color=0d0208&title_color=ff2a3c&text_color=ffd7dc)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Glitch121212&show_icons=true&hide_border=true&bg_color=14030c&title_color=ff2a3c&icon_color=ff2a3c&text_color=ffd7dc" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Glitch121212&layout=compact&hide_border=true&bg_color=14030c&title_color=ff2a3c&text_color=ffd7dc" alt="Top languages"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Glitch121212&bg_color=14030c&color=ff2a3c&line=ff2a3c&point=ffffff&area=true&area_color=5c0f1c&hide_border=true" alt="Contribution activity" width="100%"/>
 
 </div>
 
